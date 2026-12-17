@@ -44,6 +44,29 @@
 
 <table>
 <tr>
+<td colspan="2">
+<table>
+<tr>
+<td width="62%" valign="top">
+
+#### 🌀 [Fourier Face Epicycles](https://github.com/adityadalal4/Fourier-Face-Epicycles)
+Give it a photo and a chain of up to 800 spinning circles redraws your face in one continuous stroke, then the line art dissolves back into the photo. That's me on the right.
+
+- **Face detection** with a Haar cascade; **portrait mode** masks out busy backgrounds
+- **Canny edges** with an automatic threshold search, chained into one path by a greedy tour
+- **Discrete Fourier transform** of the path as a complex signal: each coefficient is one circle
+
+`OpenCV` `NumPy` `Fourier series` `Pillow`
+
+</td>
+<td width="38%" align="center">
+<img src="assets/fourier-face.gif" alt="Spinning Fourier epicycles draw my face as line art, which then fades into the photo" width="220">
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 #### 🧍 [Sp-Lite](https://github.com/adityadalal4/Sp-Lite---Lightweight-4D-Splatting)
