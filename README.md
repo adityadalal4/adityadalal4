@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://adityadalal4.github.io">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0B6E6E&center=true&vCenter=true&width=640&lines=Robotics+MSE+%40+University+of+Pennsylvania;I+build+robots+that+see%2C+decide+and+act;Manipulation+%C2%B7+SLAM+%C2%B7+Surgical+robotics;From+2D+video+to+animated+3D+humans" alt="Typing tagline">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0B6E6E&center=true&vCenter=true&width=640&lines=Robotics+MSE+%40+University+of+Pennsylvania;I+build+robots+that+see%2C+decide+and+act;Manipulation+%C2%B7+SLAM+%C2%B7+Surgical+robotics;Robot+arms+that+catch+and+stack+blocks" alt="Typing tagline">
   </a>
 </p>
 
