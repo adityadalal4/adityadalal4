@@ -31,10 +31,10 @@
 </td>
 <td width="42%" valign="top" align="center">
 
-<a href="https://adityadalal4.github.io/demo/human-motion.html">
-  <img src="https://raw.githubusercontent.com/adityadalal4/Sp-Lite---Lightweight-4D-Splatting/main/assets/demo.gif" alt="3D human reconstructed from 2D video" width="170">
+<a href="https://adityadalal4.github.io/#showcase">
+  <img src="assets/franka-stacking.gif" alt="Franka Panda robot arm reaching down to pick up a block" width="190">
 </a>
-<br><sub><b>Sp-Lite:</b> 2D video → animated 3D human<br><a href="https://adityadalal4.github.io/demo/human-motion.html">▶ try the 3D demo</a></sub>
+<br><sub><b>Franka Panda:</b> autonomous block stacking<br><a href="https://adityadalal4.github.io/#showcase">▶ watch the full video</a></sub>
 
 </td>
 </tr>
