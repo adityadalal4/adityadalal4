@@ -33,7 +33,10 @@ jobs:
       - name: Draw total-commits card
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 repo/.github/scripts/commit_card.py "${{ github.repository_owner }}" dist/commit-stats.svg
+        # dist/ is created by the snake step's container as root, so write elsewhere and copy in.
+        run: |
+          python3 repo/.github/scripts/commit_card.py "${{ github.repository_owner }}" "$RUNNER_TEMP/commit-stats.svg"
+          sudo cp "$RUNNER_TEMP/commit-stats.svg" dist/commit-stats.svg
 
       - name: Publish to the output branch
         uses: crazy-max/ghaction-github-pages@v4
