@@ -121,6 +121,10 @@ My personal site, with robot videos and an interactive three.js 3D viewer.<br>
 ### 📊 GitHub activity
 
 <p align="center">
+  <img height="165" src="https://raw.githubusercontent.com/adityadalal4/adityadalal4/output/commit-stats.svg" alt="Total commits">
+</p>
+
+<p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=adityadalal4&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=5cc5bf&icon_color=5cc5bf&text_color=c9d1d9&ring_color=0b6e6e" alt="GitHub stats">
   <img height="165" src="https://streak-stats.demolab.com?user=adityadalal4&hide_border=true&background=0d1117&ring=0b6e6e&fire=5cc5bf&currStreakLabel=5cc5bf&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="Contribution streak">
 </p>
