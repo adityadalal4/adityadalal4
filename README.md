@@ -44,10 +44,7 @@
 
 <table>
 <tr>
-<td colspan="2">
-<table>
-<tr>
-<td width="62%" valign="top">
+<td width="50%" valign="top">
 
 #### 🌀 [Fourier Face Epicycles](https://github.com/adityadalal4/Fourier-Face-Epicycles)
 Give it a photo and a chain of up to 800 spinning circles redraws your face in one continuous stroke, then the line art dissolves back into the photo. That's me on the right.
@@ -59,11 +56,8 @@ Give it a photo and a chain of up to 800 spinning circles redraws your face in o
 `OpenCV` `NumPy` `Fourier series` `Pillow`
 
 </td>
-<td width="38%" align="center">
-<img src="assets/fourier-face.gif" alt="Spinning Fourier epicycles draw my face as line art, which then fades into the photo" width="220">
-</td>
-</tr>
-</table>
+<td width="50%" align="center">
+<img src="assets/fourier-face.gif" alt="Spinning Fourier epicycles draw my face as line art, which then fades into the photo" width="240">
 </td>
 </tr>
 <tr>
