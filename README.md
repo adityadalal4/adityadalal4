@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://adityadalal4.github.io">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0B6E6E&center=true&vCenter=true&width=640&lines=Robotics+MSE+%40+University+of+Pennsylvania;I+build+robots+that+see%2C+decide+and+act;Manipulation+%C2%B7+SLAM+%C2%B7+Surgical+robotics;Robot+arms+that+catch+and+stack+blocks" alt="Typing tagline">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0B6E6E&center=true&vCenter=true&width=640&lines=Robotics+MSE+%40+University+of+Pennsylvania;I+build+robots+that+see%2C+decide+and+act;Manipulation+%C2%B7+SLAM+%C2%B7+Surgical+robotics;Robot+arms+that+catch+and+stack+blocks;From+dental+X-ray+to+robot+tooth+extraction" alt="Typing tagline">
   </a>
 </p>
 
@@ -43,6 +43,23 @@
 ### 🚀 Featured projects
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🦷 [X-ray to Robot: Tooth Extraction](https://github.com/adityadalal4/Robot-Intelligence#from-an-x-ray-to-the-robot-end-to-end)
+Give it a dental X-ray, draw a box round each tooth, and a two-arm ALOHA robot in MuJoCo cuts the gum, drills the bone and pulls the tooth out. It can also put the tooth back in. The X-ray on the right steers the drill.
+
+- **Tooth finding** with per-box Otsu + watershed on real panoramic X-rays (DENTEX)
+- **3D jaw model**: bite-plane leveling, bone below the crest, rounded bone and continuous gum
+- **Impacted teeth** found from lean and a path-of-withdrawal search. Drill bores are kept clear of roots and neighbours.
+
+`MuJoCo` `Gymnasium` `OpenCV` `scikit-image` `NumPy`
+
+</td>
+<td width="50%" align="center">
+<img src="assets/xray-tooth-robot.gif" alt="ALOHA robot drilling and pulling a molar in simulation, beside a live X-ray view" width="340">
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
