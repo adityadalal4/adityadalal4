@@ -49,6 +49,8 @@
 #### 🦷 [X-ray to Robot: Tooth Extraction](https://github.com/adityadalal4/Robot-Intelligence#from-an-x-ray-to-the-robot-end-to-end)
 Give it a real dental X-ray and a box round each tooth: it builds a 3D jaw, and a two-arm ALOHA robot drills the bone and pulls the tooth out, or plugs it back in.
 
+📄 [Preprint (PDF)](https://github.com/adityadalal4/Robot-Intelligence/blob/main/cone_cube/paper/preprint.pdf)
+
 `MuJoCo` `OpenCV` `Watershed` `3D modeling`
 
 </td>
@@ -128,7 +130,7 @@ My personal site, with robot videos and an interactive three.js 3D viewer.<br>
 | | Robot | Highlights |
 | :---: | --- | --- |
 | 🦾 | **Autonomous block stacking** (Franka Emika Panda) | AprilTag perception · cached IK · RRT · turntable prediction · [watch](https://adityadalal4.github.io/#showcase) |
-| 🦷 | **X-ray to Robot: tooth extraction** (ALOHA, simulation) | Real dental X-ray → 3D jaw → drill and pull the tooth, or plug it back · [code](https://github.com/adityadalal4/Robot-Intelligence#from-an-x-ray-to-the-robot-end-to-end) |
+| 🦷 | **X-ray to Robot: tooth extraction** (ALOHA, simulation) | Real dental X-ray → 3D jaw → drill and pull the tooth, or plug it back · [code](https://github.com/adityadalal4/Robot-Intelligence#from-an-x-ray-to-the-robot-end-to-end) · [preprint](https://github.com/adityadalal4/Robot-Intelligence/blob/main/cone_cube/paper/preprint.pdf) |
 | 💊 | **Pills Buddy**, 🏆 GT IEEE RoboTech | Medicine-dispensing robot for elderly care · [watch](https://www.youtube.com/watch?v=kDwJEyjnTAw) |
 | 🐕 | **Smog Dog**, 🏆 MakeMIT | Pollution-tracking robot with SLAM and sensor fusion · [watch](https://www.instagram.com/reel/CqLybONjRWI/) |
 
