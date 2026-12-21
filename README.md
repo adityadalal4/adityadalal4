@@ -47,13 +47,9 @@
 <td width="50%" valign="top">
 
 #### 🦷 [X-ray to Robot: Tooth Extraction](https://github.com/adityadalal4/Robot-Intelligence#from-an-x-ray-to-the-robot-end-to-end)
-Give it a dental X-ray, draw a box round each tooth, and a two-arm ALOHA robot in MuJoCo cuts the gum, drills the bone and pulls the tooth out. It can also put the tooth back in. The X-ray on the right steers the drill.
+Give it a real dental X-ray and a box round each tooth: it builds a 3D jaw, and a two-arm ALOHA robot drills the bone and pulls the tooth out, or plugs it back in.
 
-- **Tooth finding** with per-box Otsu + watershed on real panoramic X-rays (DENTEX)
-- **3D jaw model**: bite-plane leveling, bone below the crest, rounded bone and continuous gum
-- **Impacted teeth** found from lean and a path-of-withdrawal search. Drill bores are kept clear of roots and neighbours.
-
-`MuJoCo` `Gymnasium` `OpenCV` `scikit-image` `NumPy`
+`MuJoCo` `OpenCV` `Watershed` `3D modeling`
 
 </td>
 <td width="50%" align="center">
@@ -132,6 +128,7 @@ My personal site, with robot videos and an interactive three.js 3D viewer.<br>
 | | Robot | Highlights |
 | :---: | --- | --- |
 | 🦾 | **Autonomous block stacking** (Franka Emika Panda) | AprilTag perception · cached IK · RRT · turntable prediction · [watch](https://adityadalal4.github.io/#showcase) |
+| 🦷 | **X-ray to Robot: tooth extraction** (ALOHA, simulation) | Real dental X-ray → 3D jaw → drill and pull the tooth, or plug it back · [code](https://github.com/adityadalal4/Robot-Intelligence#from-an-x-ray-to-the-robot-end-to-end) |
 | 💊 | **Pills Buddy**, 🏆 GT IEEE RoboTech | Medicine-dispensing robot for elderly care · [watch](https://www.youtube.com/watch?v=kDwJEyjnTAw) |
 | 🐕 | **Smog Dog**, 🏆 MakeMIT | Pollution-tracking robot with SLAM and sensor fusion · [watch](https://www.instagram.com/reel/CqLybONjRWI/) |
 
